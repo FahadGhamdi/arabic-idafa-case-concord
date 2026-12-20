@@ -1,0 +1,10 @@
+d8d26ce853da229dda3297b75c2e9a00  round3_stimuli.tsv
+fd96936f9944def6e6c8902541821983  llm_eval/llm_stimuli.tsv
+7b1d6099bc7faf0d97608121046d1b69  llm_eval/subset_head.txt
+55b1ea17e659514ad8608f47c16ac657  llm_eval/subset_head_half.txt
+e04b799cf9ffb436d6268bf8914a5477  llm_eval/subset_head_half2.txt
+589ea7d2e9e60a6e475729068391bde9  llm_eval/subset_robust.txt
+705a9a72c91350944ad342c7311597e1  nat/natural_items.json
+fdf03a700bf9cba86640b33eda4669c9  nat/natural_stimuli.tsv
+59472646ea9dbe252e9917dc06c3c35e  nat/padt_sents.json
+fb37f141602661bce83c62b251fce550  nat/inventory.json

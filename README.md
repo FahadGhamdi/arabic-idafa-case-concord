@@ -1,17 +1,12 @@
 # Genitive Overprediction in Arabic Iḍāfa
 
-Reproducibility code and dated bilingual analysis plans for the adjective case-concord diagnostic.
+Code and dated analysis plans for the adjective case-concord diagnostic. The [plans](protocols/README.md) include the Arabic originals, English translations and recorded amendments. This is a code-only distribution. The separate Online Resource 1, `ESM_1_Reproduction.zip`, contains the archived inputs and outputs needed to reproduce the paper's automatic analyses.
 
-## Get the source files
+## Reproduce the archived automatic results
 
-Download [source.patch](./source.patch) using GitHub's **Download raw file** button. The patch contains the complete 81-file code release with its directory structure and executable script permissions. Apply it inside an empty directory:
+1. Obtain Online Resource 1 from the article's supplementary material and extract it into a separate working directory.
+2. Inside its `ESM_1_Reproduction` folder, install the pinned Python dependencies from `requirements.txt` and run `bash setup_data.sh` to fetch the required external sources.
+3. Run `bash reproduce.sh` to recompute analyses from the saved system outputs. Run `python check_numbers.py` to check the tracked historical results. You can run the checker directly against the archived reports without rerunning the pipeline.
+4. Appendix S2 programs in `appendix_s2/` run beside the extracted `ESM_1_Reproduction` directory. Review their README for the expected layout. See `REGENERATE.md` for optional model reruns.
 
-```bash
-mkdir arabic-idafa-source
-cd arabic-idafa-source
-git apply --whitespace=nowarn ../source.patch
-```
-
-The patch's SHA-256 is `ed4b186d458ce285fe70b2e3a475f14c916d3866348b3f9f836cf2c4563bfb9b`. After extraction, see `README.md` for the reproduction workflow, `protocols/README.md` for the dated Arabic plans and English translations, and `LICENSE` for terms.
-
-The full analysis inputs and archived model outputs are supplied as Online Resource 1 with the article. The item-level linguistic audit and adjudication are provided separately in Online Resource 2.
+Only load saved pickle files from a trusted source. The code-only tree does not include model weights, raw model responses, corpus extracts or item-level linguistic judgments. The latter are documented in the separate journal supplement. See `LICENSE` for software licensing and third-party data notes. Downstream datasets and models retain their own terms.

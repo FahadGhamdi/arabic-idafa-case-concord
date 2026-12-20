@@ -1,0 +1,44 @@
+{
+ "gemma-4": {
+  "device": "cpu",
+  "dtype": "float32",
+  "attn_implementation": "eager",
+  "generate": {},
+  "tag": "_fp32cpu"
+ },
+ "gemma-2-9b": {
+  "device": "mps",
+  "dtype": "float32",
+  "attn_implementation": "eager",
+  "generate": {},
+  "tag": "_fp32mps"
+ },
+ "silma": {
+  "device": "mps",
+  "dtype": "bfloat16",
+  "attn_implementation": "eager",
+  "generate": {},
+  "tag": "_bf16mps"
+ },
+ "fanar": {
+  "device": "mps",
+  "dtype": "bfloat16",
+  "attn_implementation": "eager",
+  "generate": {},
+  "tag": "_bf16mps"
+ },
+ "llama-3-8b": {
+  "device": "mps",
+  "dtype": "bfloat16",
+  "attn_implementation": "eager",
+  "generate": {},
+  "tag": "_bf16mps"
+ },
+ "qwen2.5-32b": {
+  "device": "mps",
+  "dtype": "bfloat16",
+  "attn_implementation": null,
+  "generate": {},
+  "tag": "_bf16mps"
+ }
+}
